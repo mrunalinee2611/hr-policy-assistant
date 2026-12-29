@@ -1,0 +1,5 @@
+fastapi==0.168.1
+psycopg==3.3.11
+psycopg-binary==3.3.11
+requests==2.34.2
+uvicorn==0.57.0
